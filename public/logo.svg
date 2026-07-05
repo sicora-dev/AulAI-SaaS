@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" fill="none">
+  <!-- Brand mark: rounded square with "AI" -->
+  <rect width="40" height="40" rx="10" fill="#14110C"/>
+  <text x="20" y="26" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="13" fill="#FAF8F4" text-anchor="middle" letter-spacing="0.5">AI</text>
+  <!-- Wordmark: "AulAI" -->
+  <text x="50" y="26" font-family="Georgia, serif" font-weight="600" font-size="20" fill="#14110C" letter-spacing="-0.4">Aul</text>
+  <text x="80" y="26" font-family="Georgia, serif" font-weight="600" font-size="20" fill="#4338CA" letter-spacing="-0.4">AI</text>
+</svg>

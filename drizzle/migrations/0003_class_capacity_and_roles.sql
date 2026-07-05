@@ -1,0 +1,2 @@
+ALTER TABLE "classes"
+ADD COLUMN IF NOT EXISTS "max_students" integer NOT NULL DEFAULT 30;
